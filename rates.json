@@ -1,11 +1,11 @@
 {
   "source": "Frankfurter (ECB reference, daily updated)",
-  "fetched_at_utc": "2026-12-16T07:56:58.877Z",
-  "date": "2026-12-15",
+  "fetched_at_utc": "2026-12-16T18:49:31.391Z",
+  "date": "2026-12-16",
   "base": "JPY",
   "quote": "CNY",
-  "cny_per_jpy": 0.041339,
-  "jpy_per_10000_to_cny": 413.39,
-  "alipay_jpy_per_10k_rmb": 413.39,
-  "wechat_jpy_per_10k_rmb": 413.39
+  "cny_per_jpy": 0.041427,
+  "jpy_per_10000_to_cny": 414.27,
+  "alipay_jpy_per_10k_rmb": 414.27,
+  "wechat_jpy_per_10k_rmb": 414.27
 }
